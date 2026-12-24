@@ -22,3 +22,7 @@ public:
     virtual void Reflect(const Line& axis) = 0;
     virtual void Scale(const Point& center, double coefficient) = 0;
 };
+
+inline bool Shape::operator!=(const Shape& another) const {
+    return not(*this == another);
+}
